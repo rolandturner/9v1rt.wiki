@@ -11,6 +11,9 @@
 - Test Ubin SDR if it's already up (unlikely)
 
 # Timeline
+## Friday July 25
+- 20:00-21:00 Briefing
+
 ## Saturday July 26
 - 13:00 Lunch at one of the food places near Changi Point Ferry Terminal, for those who wish to join
 - 13:45 Assemble at Changi Point Ferry Terminal (N.B. **not** Changi Ferry Terminal)
