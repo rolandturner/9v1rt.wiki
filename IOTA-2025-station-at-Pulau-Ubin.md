@@ -5,7 +5,7 @@
   - 17th in DXpedition Multi-Single
 - Expose interested newcomers to portable, overnight operation.
 
-# Additional things to try while we're there:
+## Additional things to try while we're there:
 - Attempt calls with Hugh (UK), OrionGamerCat (Austria), Samuel as F6KAR (France)
 - First ever POTA activation of SG-0039
 - Test Ubin SDR if it's already up (unlikely)
