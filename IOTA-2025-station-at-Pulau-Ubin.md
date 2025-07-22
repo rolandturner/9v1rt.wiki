@@ -32,7 +32,7 @@ Everyone is responsible for their own gear. Here are some things to consider:
 ||1|Haoyuan|
 
 # Permits
-## Nparks
+## National Parks
 - Maman Campsite
 - Antennas
 - People
