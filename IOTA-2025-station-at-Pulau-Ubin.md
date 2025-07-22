@@ -5,7 +5,9 @@
 
 # Timeline
 ## Saturday July 26
-- 14:00 Depart Changi Point Ferry Terminal (N.B. **not** Changi Ferry Terminal)
+- 13:00 Lunch at one of the food places near Changi Point Ferry Terminal, for those who wish to join
+- 13:45 Assemble at Changi Point Ferry Terminal (N.B. **not** Changi Ferry Terminal)
+- 14:00 Depart
 - 14:30 Set up camp and station at Maman | Sightseeing for those who wish to.
 - 18:00 Dinner near Pulau Ubin Jetty | Last minute provisions purchases
 - 19:00 Latest possible departure from Pulau Ubin Jetty for day trip people
@@ -13,23 +15,48 @@
 - 20:00 Contest commences. Start operation.
 ## Sunday July 27
 - 08:00 Earliest completion of operation | Strike camp
-- 09:00 Vacate campsite
+- 09:00 Vacate campsite | More sightseeing for those who wish to, and aren't exhausted...
 
 # Equipment
 ## Personal
 Everyone is responsible for their own gear. Here are some things to consider:
-- TODO
+- Some cash
+  - It is rumoured that the restaurants and provision store don't take electronic payment.
+- Food and water for ~20 hours
+  - Assuming lunch before leaving Changi and dinner near the Ubin Jetty: this means water, snacks, and breakfast
+  - It's probably sensible to carry extra water as we'll sweat more than usual
+- Mosquito repellent
+- Sunscreen and hat if you're planning to do any sight-seeing.
+- Wet weather gear (umbrella, raincoat, ...)
+- Towel
+- Change of clothes
+- Torch, with new/charged battery (head-mounted is desirable)
+- Toiletries (toothbrush and paste, soap, wet-wipes, ...)
+- Sleeping bag, sheet, mat, ...
+- Charged power bank and cable to feed your phone
+- Fan with charged battery
 ## Camp
 |Item|Count|Who?|
 |-|-|-|
-|2-man tent|1|Gopalan|
+|2-man tent|1|Gopal|
 ||2|Roland|
+
 ## Station
 |Item|Count|Who?|
 |-|-|-|
-|IC-7300|1|Haoyuan? Roland?|
+|IC-7300, PAC-12, paddle, antenna analyser, 15 m RG-58|1|Haoyuan|
+|Better coax?|~15 m|Roland|
+|IC-7300 to Powerpole cable|1|Roland|
+|MFJ-4403 load conditioner|1|Roland|
+|Cigarette lighter plug to Powerpole converter|1|Roland|
+|Short power cable with Powerpole connectors|1|Roland|
+|Inline USB current/volt meter|1|Roland|
 |20 Ah battery|2|Roland|
-||1|Haoyuan|
+||2|Haoyuan|
+|100 Ah battery|1|JT|
+|Foldable table and camping light|1|Haoyuan|
+|Foldable chair|2|Haoyuan|
+||2|Roland|
 
 # Permits
 ## National Parks
@@ -48,3 +75,6 @@ Everyone is responsible for their own gear. Here are some things to consider:
 - People
   - (as above)
   - Eric 9V1EO
+
+# Useful information
+- Maidenhead locator: OJ11xk
