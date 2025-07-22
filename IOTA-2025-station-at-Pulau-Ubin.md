@@ -18,7 +18,8 @@
 - 13:00 Lunch at one of the food places near Changi Point Ferry Terminal, for those who wish to join
 - 13:45 Assemble at Changi Point Ferry Terminal (N.B. **not** Changi Ferry Terminal)
   - Kishore is flying in sometime Saturday, so will arrive later and meet us at Maman campsite instead.
-  - Ian and Ay won't join us overnight, but may visit.
+  - Ay won't join us overnight, but plans to visit during the day so may join us here.
+  - Ian likewise, but is also considering arriving early Sunday morning.
 - 14:00 Depart
 - 14:30 Set up camp and station at Maman | Sightseeing for those who wish to
 - 18:00 Dinner near Pulau Ubin Jetty | Last minute provisions purchases
