@@ -17,7 +17,7 @@
 ## Saturday July 26
 - 13:00 Lunch at one of the food places near Changi Point Ferry Terminal, for those who wish to join
 - 13:45 Assemble at Changi Point Ferry Terminal (N.B. **not** Changi Ferry Terminal)
-  - Kishore is flying in sometime Saturday, so will arrive later ad meet us at Maman campsite instead.
+  - Kishore is flying in sometime Saturday, so will arrive later and meet us at Maman campsite instead.
   - Ian and Ay won't join us overnight, but may visit.
 - 14:00 Depart
 - 14:30 Set up camp and station at Maman | Sightseeing for those who wish to
