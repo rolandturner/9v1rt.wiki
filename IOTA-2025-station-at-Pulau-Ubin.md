@@ -45,4 +45,6 @@ Everyone is responsible for their own gear. Here are some things to consider:
 ## IMDA
 - Single IC-7300, 80/40/20/15/10 m, 100 W
 - 9VIO
-- Same people as above, plus Eric 9V1EO
+- People
+  - (as above)
+  - Eric 9V1EO
