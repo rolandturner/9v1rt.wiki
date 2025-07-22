@@ -57,7 +57,6 @@ Everyone is responsible for their own gear. Here are some things to consider:
 |100 Ah battery|1|JT|
 |Foldable table and camping light|1|Haoyuan|
 |Foldable chair|2|Haoyuan|
-||2|Roland|
 
 # Permits
 ## National Parks
