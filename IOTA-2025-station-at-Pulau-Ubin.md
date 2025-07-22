@@ -21,6 +21,7 @@
   - Ay won't join us overnight, but plans to visit during the day so may join us here.
   - Ian likewise, but is also considering arriving early Sunday morning.
 - 14:00 Depart
+- TODO: Taxi or walk to Maman?
 - 14:30 Set up camp and station at Maman | Sightseeing for those who wish to
 - 18:00 Dinner near Pulau Ubin Jetty | Last minute provisions purchases
 - 19:00 Latest possible departure from Pulau Ubin Jetty for day trip people
@@ -54,11 +55,12 @@ Everyone is responsible for their own gear. Here are some things to consider:
 |-|-|-|
 |2-man tent|1|Gopal|
 ||2|Roland|
+|Trolley|1|Roland|
 
 ## Station
 |Item|Count|Who?|
 |-|-|-|
-|IC-7300, PAC-12, paddle, microphone, antenna analyser, 15 m RG-58|1|Haoyuan|
+|IC-7300, PAC-12, paddle, microphone?, antenna analyser, 15 m RG-58|1|Haoyuan|
 |Better coax?|~15 m|Roland|
 |IC-7300 to Powerpole cable|1|Roland|
 |MFJ-4403 load conditioner|1|Roland|
