@@ -1,21 +1,30 @@
 # Objectives
-- Establish and operate an [Island Station - DXpedition](https://www.rsgbcc.org/hf/rules/2024/riota.shtml) as 9V1IO for [IOTA 2025](https://www.rsgbcc.org/hf/iota.shtml) at the [Maman Campsite, Pulau Ubin](https://www.nparks.gov.sg/pulau-ubin/activities/camping)
-- Improve upon our 2024 result: [47th in Multi-Single](https://www.rsgbcc.org/cgi-bin/hfresults.pl?Contest=IOTA%20Contest&year=2024)
-- Expose interested newcomers to portable, overnight operation
+- Establish and operate an [Island Station - DXpedition](https://www.rsgbcc.org/hf/rules/2024/riota.shtml) as 9V1IO for [IOTA 2025](https://www.rsgbcc.org/hf/iota.shtml) at the [Maman Campsite, Pulau Ubin](https://www.nparks.gov.sg/pulau-ubin/activities/camping).
+- Improve upon our 2024 result:
+  - [47th in Multi-Single](https://www.rsgbcc.org/cgi-bin/hfresults.pl?Contest=IOTA%20Contest&year=2024)
+  - 17th in DXpedition Multi-Single
+- Expose interested newcomers to portable, overnight operation.
+
+# Additional things to try while we're there:
+- Attempt calls with Hugh (UK), OrionGamerCat (Austria), Samuel as F6KAR (France)
+- First ever POTA activation of SG-0039
+- Test Ubin SDR if it's already up (unlikely)
 
 # Timeline
 ## Saturday July 26
 - 13:00 Lunch at one of the food places near Changi Point Ferry Terminal, for those who wish to join
 - 13:45 Assemble at Changi Point Ferry Terminal (N.B. **not** Changi Ferry Terminal)
+  - Kishore is flying in sometime Saturday, so will arrive later ad meet us at Maman campsite instead.
+  - Ian and Ay won't join us overnight, but may visit.
 - 14:00 Depart
-- 14:30 Set up camp and station at Maman | Sightseeing for those who wish to.
+- 14:30 Set up camp and station at Maman | Sightseeing for those who wish to
 - 18:00 Dinner near Pulau Ubin Jetty | Last minute provisions purchases
 - 19:00 Latest possible departure from Pulau Ubin Jetty for day trip people
 - 19:30 Yak Hong Provision Shop closes
-- 20:00 Contest commences. Start operation.
+- 20:00 Contest commences | Start operation
 ## Sunday July 27
 - 08:00 Earliest completion of operation | Strike camp
-- 09:00 Vacate campsite | More sightseeing for those who wish to, and aren't exhausted...
+- 09:00 Vacate campsite | More sightseeing for those who wish to, and aren't exhausted
 
 # Equipment
 ## Personal
@@ -23,10 +32,10 @@ Everyone is responsible for their own gear. Here are some things to consider:
 - Some cash
   - It is rumoured that the restaurants and provision store don't take electronic payment.
 - Food and water for ~20 hours
-  - Assuming lunch before leaving Changi and dinner near the Ubin Jetty: this means water, snacks, and breakfast
-  - It's probably sensible to carry extra water as we'll sweat more than usual
+  - Assuming lunch before leaving Changi and dinner near the Ubin Jetty, this means water, snacks, and breakfast.
+  - It's probably sensible to carry extra water as we'll sweat more than usual.
 - Mosquito repellent
-- Sunscreen and hat if you're planning to do any sight-seeing.
+- Sunscreen and hat if you're planning to do any sight-seeing
 - Wet weather gear (umbrella, raincoat, ...)
 - Towel
 - Change of clothes
