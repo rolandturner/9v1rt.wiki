@@ -55,7 +55,7 @@ Everyone is responsible for their own gear. Here are some things to consider:
 |-|-|-|
 |2-man tent|1|Gopal|
 ||2|Roland|
-|Trolley|1|Roland|
+|**Trolley?**|1|Roland|
 
 ## Station
 |Item|Count|Who|
