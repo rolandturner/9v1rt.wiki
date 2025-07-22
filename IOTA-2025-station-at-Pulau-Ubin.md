@@ -78,3 +78,4 @@ Everyone is responsible for their own gear. Here are some things to consider:
 
 # Useful information
 - Maidenhead locator: OJ11xk
+<img width="847" height="468" alt="image" src="https://github.com/user-attachments/assets/b676e55e-e876-462d-a0bb-0517e582634c" />
