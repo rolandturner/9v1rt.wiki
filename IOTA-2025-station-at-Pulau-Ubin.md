@@ -60,8 +60,8 @@ Everyone is responsible for their own gear. Here are some things to consider:
 ## Station
 |Item|Count|Who|
 |-|-|-|
-|IC-7300, PAC-12, paddle, **microphone?**, antenna analyser, 15 m RG-58|1|Haoyuan|
-|**Better coax?**|~15 m|Roland|
+|IC-7300, PAC-12, paddle, microphone, USB cable, antenna analyser, 15 m RG-58|1|Haoyuan|
+|~15 m RG-213 with PL-259 adaptors|1|Roland|
 |IC-7300 to Powerpole cable|1|Roland|
 |MFJ-4403 load conditioner|1|Roland|
 |Cigarette lighter plug to Powerpole converter|1|Roland|
@@ -72,7 +72,7 @@ Everyone is responsible for their own gear. Here are some things to consider:
 |100 Ah battery|1|JT|
 |Foldable table and camping light|1|Haoyuan|
 |Foldable chair|2|Haoyuan|
-
+|Safety cones for radials|~15|Roland|
 # Permits
 ## National Parks
 - Maman Campsite
