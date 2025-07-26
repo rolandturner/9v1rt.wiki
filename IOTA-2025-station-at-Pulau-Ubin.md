@@ -21,7 +21,7 @@
   - Ay won't join us overnight, but plans to visit during the day so may join us here.
   - Ian likewise, but is also considering arriving early Sunday morning.
 - 14:00 Depart
-- **Taxi or walk to Maman?**
+- Taxi (van) to campsite for gear and any who need it. Walk for those who'd like to.
 - 14:30 Set up camp and station at Maman | Sightseeing for those who wish to
 - 18:00 Dinner near Pulau Ubin Jetty | Last minute provisions purchases
 - 19:00 Latest possible departure from Pulau Ubin Jetty for day trip people
@@ -73,6 +73,9 @@ Everyone is responsible for their own gear. Here are some things to consider:
 |Foldable table and camping light|1|Haoyuan|
 |Foldable chair|2|Haoyuan|
 |Safety cones for radials|~15|Roland|
+|EFHW, feeder, antenna switch|1|Klaus|
+|10 m squid pole and guys|1|Roland|
+
 # Permits
 ## National Parks
 - Maman Campsite
